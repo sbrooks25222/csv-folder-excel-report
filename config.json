@@ -1,0 +1,6 @@
+{
+  "output_file": "monthly_sales_report.xlsx",
+  "group_by": ["rep", "region"],
+  "date_column": "date",
+  "amount_column": "amount"
+}
